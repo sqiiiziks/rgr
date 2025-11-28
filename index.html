@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Інструмент шифрування RSA</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Інструмент шифрування RSA</h1>
+            <p>Безпечне шифрування та розшифрування повідомлень</p>
+        </header>
+
+        <div class="main-content">
+            <div class="control-panel">
+                <div class="key-section">
+                    <h2>Керування ключами</h2>
+                    <button id="generateKeys" class="btn btn-primary">Згенерувати RSA ключі</button>
+                    <div class="key-display" id="keyDisplay"></div>
+                </div>
+
+                <div class="message-section">
+                    <h2>Повідомлення</h2>
+                    <textarea id="messageInput" placeholder="Введіть ваше повідомлення тут..."></textarea>
+                    
+                    <div class="button-group">
+                        <button id="encryptBtn" class="btn btn-success">Зашифрувати</button>
+                        <button id="decryptBtn" class="btn btn-warning">Розшифрувати</button>
+                        <button id="clearBtn" class="btn btn-secondary">Очистити</button>
+                    </div>
+                </div>
+
+                <div class="result-section">
+                    <h2>Результат</h2>
+                    <textarea id="resultOutput" readonly placeholder="Зашифрований/розшифрований результат з'явиться тут..."></textarea>
+                </div>
+            </div>
+
+            <div class="console-panel">
+                <div class="console-header">
+                    <h2>Консоль процесів</h2>
+                    <button id="clearConsole" class="btn-clear-console">Очистити</button>
+                </div>
+                <div id="console" class="console"></div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
